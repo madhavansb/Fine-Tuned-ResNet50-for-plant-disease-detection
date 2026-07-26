@@ -1,0 +1,13 @@
+# Python-generated files
+*.pth
+class_names.txt
+confusion_matrix.png
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+# Virtual environments
+.venv
+
